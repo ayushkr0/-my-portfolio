@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ayush - Machine Learning & AI Engineer Portfolio
 
-## Getting Started
+A modern, responsive portfolio website showcasing my expertise in Machine Learning, Artificial Intelligence, and Data Science. Built with cutting-edge technologies and featuring a beautiful glassmorphism design.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Modern Design**: Clean, professional layout with glassmorphism effects
+- **Smooth Animations**: Framer Motion powered animations for enhanced user experience
+- **Responsive Design**: Fully responsive across all devices and screen sizes
+- **Performance Optimized**: Built with Next.js 15 and optimized for speed
+- **SEO Friendly**: Proper metadata and structured content
+- **Interactive Elements**: Hover effects, smooth scrolling, and dynamic content
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Technologies Used
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Framework**: Next.js 15 with App Router
+- **Styling**: Tailwind CSS with custom animations
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Language**: TypeScript
+- **Font**: Inter (Google Fonts)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📱 Sections
 
-## Learn More
+1. **Hero Section**: Eye-catching introduction with animated elements
+2. **About Section**: Professional background and experience
+3. **Skills Section**: Interactive skill bars with proficiency levels
+4. **Projects Section**: Showcase of AI/ML projects with technologies used
+5. **Contact Section**: Professional contact information and social links
 
-To learn more about Next.js, take a look at the following resources:
+## 🎨 Design Features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Glassmorphism**: Modern glass-like effects with backdrop blur
+- **Gradient Text**: Beautiful gradient text effects for headings
+- **Hover Animations**: Smooth lift and glow effects on interactive elements
+- **Dark Theme**: Professional dark theme with blue accent colors
+- **Custom Animations**: Tailwind CSS custom animations for enhanced UX
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🚀 Getting Started
 
-## Deploy on Vercel
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📦 Available Scripts
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run start` - Start production server
+- `npm run lint` - Run ESLint
+
+## 🎯 Key Highlights
+
+- **AI/ML Focus**: Specialized content for Machine Learning and AI professionals
+- **Performance**: Optimized for fast loading and smooth interactions
+- **Accessibility**: Built with accessibility best practices
+- **Modern Stack**: Uses the latest web technologies and best practices
+- **Customizable**: Easy to modify content and styling
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+---
+
+Built with ❤️ by Ayush - Machine Learning & AI Engineer
